@@ -1,0 +1,50 @@
+detector:
+  color_ranges:
+    red:
+      - hsv_lower: [0, 100, 100]
+        hsv_upper: [10, 255, 255]
+      - hsv_lower: [160, 100, 100]
+        hsv_upper: [180, 255, 255]
+    blue:
+      - hsv_lower: [90, 80, 80]   # was [100, 100, 100]
+        hsv_upper: [140, 255, 255]
+    yellow:
+      - hsv_lower: [20, 100, 100]
+        hsv_upper: [40, 255, 255]
+    white:
+      - hsv_lower: [0, 0, 180]
+        hsv_upper: [180, 30, 255]
+
+  min_area: 800
+  max_area: 50000
+  min_aspect_ratio: 0.3
+  max_aspect_ratio: 3.0
+  epsilon_factor: 0.04
+  
+  contour_color: [255, 255, 255]
+  contour_thickness: 3
+  label_color: [255, 255, 255]
+  label_font_scale: 0.7
+  label_thickness: 2
+
+tts:
+  enabled: true
+  rate: 180
+  volume: 1.0
+  cooldown_seconds: 3
+
+camera:
+  source: 0
+  width: 640
+  height: 480
+  fps: 30
+
+services:
+  photo:
+    output_dir: "./output/photos"
+    supported_formats: [".jpg", ".jpeg", ".png", ".bmp"]
+  
+  video:
+    output_dir: "./output/videos"
+    codec: "mp4v"
+    output_extension: ".mp4"

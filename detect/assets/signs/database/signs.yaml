@@ -1,0 +1,101 @@
+signs:
+- id: stop
+  name_uk: Стоп
+  name_en: Stop
+  category: prohibitory
+  shape: octagon
+  color_primary: red
+  color_secondary: white
+  description: Зупинка перед перехрестям
+  priority: 1
+  template_path: assets/signs/templates/stop.png
+- id: yield
+  name_uk: Дати дорогу
+  name_en: Yield
+  category: warning
+  shape: triangle
+  color_primary: red
+  color_secondary: white
+  description: Поступитися дорогою
+  priority: 2
+  template_path: assets/signs/templates/yield.png
+- id: speed_60
+  name_uk: Обмеження швидкості 60
+  name_en: Speed limit 60
+  category: prohibitory
+  shape: circle
+  color_primary: red
+  color_secondary: white
+  description: Максимальна швидкість 60 км/год
+  priority: 3
+  template_path: assets/signs/templates/speed_60.png
+- id: speed_90
+  name_uk: Обмеження швидкості 90
+  name_en: Speed limit 90
+  category: prohibitory
+  shape: circle
+  color_primary: red
+  color_secondary: white
+  description: Максимальна швидкість 90 км/год
+  priority: 3
+  template_path: assets/signs/templates/speed_90.png
+- id: no_entry
+  name_uk: В'їзд заборонено
+  name_en: No entry
+  category: prohibitory
+  shape: circle
+  color_primary: red
+  color_secondary: white
+  description: Заборонено в'їзд усіх ТЗ
+  priority: 1
+  template_path: assets/signs/templates/no_entry.png
+- id: pedestrian_crossing
+  name_uk: Пішохідний перехід
+  name_en: Pedestrian crossing
+  category: warning
+  shape: triangle
+  color_primary: yellow
+  color_secondary: black
+  description: Попередження про пішохідний перехід
+  priority: 1
+  template_path: assets/signs/templates/pedestrian_crossing.png
+- id: mandatory_straight
+  name_uk: Рух прямо
+  name_en: Straight ahead only
+  category: mandatory
+  shape: circle
+  color_primary: blue
+  color_secondary: white
+  description: Обов'язковий напрямок руху прямо
+  priority: 4
+  template_path: assets/signs/templates/mandatory_straight.png
+- id: children
+  name_uk: Діти
+  name_en: Children
+  category: warning
+  shape: triangle
+  color_primary: yellow
+  color_secondary: black
+  description: Увага, діти на дорозі
+  priority: 1
+  template_path: assets/signs/templates/children.png
+- id: roundabout
+  name_uk: Круговий рух
+  name_en: Roundabout
+  category: warning
+  shape: triangle
+  color_primary: yellow
+  color_secondary: black
+  description: Попередження про перехрестя з круговим рухом
+  priority: 2
+  template_path: assets/signs/templates/roundabout.png
+- id: parking
+  name_uk: Паркування
+  name_en: Parking
+  category: informative
+  shape: square
+  color_primary: blue
+  color_secondary: white
+  description: Місце для паркування
+  priority: 5
+  template_path: assets/signs/templates/parking.png
